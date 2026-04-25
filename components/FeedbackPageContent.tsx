@@ -91,7 +91,7 @@ export default function FeedbackPageContent({ locale }: FeedbackPageContentProps
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-[#C8D6CE] bg-white px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#4E5A53]">
               <MessageSquareText className="h-3.5 w-3.5 text-[#12B886]" />
-              Feedback
+              {copy.feedback.badge}
             </span>
             <h1 className="mt-5 text-4xl font-semibold tracking-tight text-[#111315] sm:text-5xl">
               {copy.feedback.title}

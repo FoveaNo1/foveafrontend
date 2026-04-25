@@ -335,6 +335,7 @@ const siteCopy = {
       waitlistLink: "Join the beta waitlist",
     },
     feedback: {
+      badge: "Feedback",
       title: "Send Feedback",
       intro:
         "Report bugs, request features, or share your thoughts. Your feedback helps us improve Fovea.",
@@ -695,6 +696,7 @@ const siteCopy = {
       waitlistLink: "加入 Beta 等候名单",
     },
     feedback: {
+      badge: "反馈",
       title: "提交反馈",
       intro:
         "你可以在这里提交 Bug、功能建议，或者任何产品反馈。你的意见会直接帮助我们改进 Fovea。",
