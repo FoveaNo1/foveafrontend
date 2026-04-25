@@ -316,7 +316,7 @@ const siteCopy = {
       ],
       extTitle: "Fovea Companion Extension",
       extBody:
-        "Optional Chrome extension for sending structured output to browser-based AI tools such as ChatGPT, Claude, Gemini, and DeepSeek.",
+        "Optional Chrome extension that delivers structured output to any input field in your browser — AI assistants, docs, tickets, forms, and beyond.",
       extButton: "Download Extension",
       extInstallNote:
         "After downloading, move the extension folder to a permanent location (e.g. your Documents folder). Open chrome://extensions, enable \"Developer mode\", click \"Load unpacked\" and select the folder. Do not move or delete this folder after loading — Chrome will remove the extension on restart if the source files are missing.",
@@ -676,7 +676,7 @@ const siteCopy = {
       ],
       extTitle: "Fovea Companion 浏览器扩展",
       extBody:
-        "可选的 Chrome 扩展，可将结构化输出发送到 ChatGPT、Claude、Gemini、DeepSeek 等浏览器端 AI 工具。",
+        "可选的 Chrome 扩展，可将结构化输出发送到浏览器中的任意输入框——AI 工具、文档、工单、表单都可以。",
       extButton: "下载扩展",
       extInstallNote:
         "下载完成后，请将扩展文件夹移动到固定位置（如「文稿」目录）。然后在 Chrome 中打开 chrome://extensions，开启「开发者模式」，点击「加载已解压的扩展程序」并选择该文件夹。请勿删除或移动此文件夹，否则 Chrome 重启后扩展会丢失。",
