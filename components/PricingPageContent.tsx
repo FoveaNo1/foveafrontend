@@ -84,10 +84,8 @@ export default function PricingPageContent({ locale }: PricingPageContentProps) 
 
         <section className="grid gap-4 md:grid-cols-3">
           {copy.pricing.plans.map((plan) => {
-            const displayPrice = billing === "annual" && plan.name === "Pro" ? "$115" : plan.price;
-            const displayPeriod = billing === "annual" && plan.name === "Pro"
-              ? locale === "zh" ? "每年" : "per year"
-              : plan.period;
+            const displayPrice = billing === "annual" ? plan.priceAnnual : plan.price;
+            const displayPeriod = billing === "annual" ? plan.periodAnnual : plan.period;
 
             return (
               <motion.article
