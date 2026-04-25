@@ -322,7 +322,7 @@ const siteCopy = {
       ],
       extTitle: "Fovea Companion Extension",
       extBody:
-        "Send Fovea's structured output straight into any input field on the web — AI tools, docs, tickets, forms, and beyond.",
+        "Deliver Fovea's structured output anywhere you type — AI tools, docs, tickets, forms, terminals, and any app you use.",
       extButton: "Download Extension",
       extInstallNote:
         "After downloading, move the extension folder to a permanent location (e.g. your Documents folder). Open chrome://extensions, enable \"Developer mode\", click \"Load unpacked\" and select the folder. Do not move or delete this folder after loading — Chrome will remove the extension on restart if the source files are missing.",
@@ -689,7 +689,7 @@ const siteCopy = {
       ],
       extTitle: "Fovea Companion 浏览器扩展",
       extBody:
-        "把 Fovea 的结构化输出直接送入网页中的任意输入框——AI 工具、文档、工单、表单都可以。",
+        "把 Fovea 的结构化输出送到你打字的任何地方——AI 工具、文档、工单、表单、终端，机器上任意应用都可以。",
       extButton: "下载扩展",
       extInstallNote:
         "下载完成后，请将扩展文件夹移动到固定位置（如「文稿」目录）。然后在 Chrome 中打开 chrome://extensions，开启「开发者模式」，点击「加载已解压的扩展程序」并选择该文件夹。请勿删除或移动此文件夹，否则 Chrome 重启后扩展会丢失。",
