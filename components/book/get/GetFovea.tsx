@@ -3,6 +3,7 @@
 import TopBar from "../TopBar";
 import SiteFoot from "../SiteFoot";
 import DownloadBlock from "./DownloadBlock";
+import { GazeEntry } from "./GazeDownload";
 import Rotation from "./Rotation";
 
 // The download page (/download): the download and a frame of four photographs in turn. Design and research:
@@ -12,6 +13,7 @@ export default function GetFovea() {
     <>
       <TopBar />
       <main>
+        <GazeEntry />
         <section className="gp-dl" aria-label="Download">
           <DownloadBlock />
           <Rotation />

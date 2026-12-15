@@ -156,6 +156,11 @@ a, button, input, select, label { -webkit-tap-highlight-color: transparent; touc
 .install.on li { opacity: 1; transform: none; }
 .install.on li:nth-child(2) { transition-delay: 50ms; }
 .install.on li:nth-child(3) { transition-delay: 100ms; }
+/* Fovea Gaze above the download (Dec 15: seen as soon as the page opens): an entry as on /download/beta,
+   in the download's left column, with its line under it rather than over it. */
+.gp-more { max-width: 1120px; margin: clamp(12px, 3vh, 36px) auto 0; padding: 0 var(--g); }
+.gp-more .acct-apps { max-width: 30em; margin: 0; }
+.gp-more .acct-apps li { border-top: 0; border-bottom: 1px solid var(--hair); }
 
 /* the frame: four photographs in turn, the new one dissolving in on top of the old (no dip to paper) */
 .plate { position: relative; }
