@@ -20,4 +20,4 @@ export const GAZE_DMG_URL: string =
 export const gazeReady = (url: string) => /^https:\/\/\S+$/.test(url.trim());
 
 /** Shown under the Fovea Gaze download. */
-export const GAZE_REQUIREMENTS = "macOS 15 or later · Apple silicon";
+export const GAZE_REQUIREMENTS = "macOS 15 or later · Apple silicon · Built-in camera required";
