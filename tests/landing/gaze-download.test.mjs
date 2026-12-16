@@ -32,7 +32,7 @@ for (const [where, C, track] of [["/download/gaze", GazeDownload, "gaze-page"], 
     assert.doesNotMatch(html, /<a /);
     assert.doesNotMatch(html, /data-download/);
     assert.match(html, /Fovea Gaze/);
-    assert.match(html, /macOS 15 or later · Apple silicon/);
+    assert.match(html, /macOS 15 or later · Apple silicon · Built-in camera required/);
   });
 
   test(`${where}, filled in: a link to that address, counted as ${track}`, () => {
