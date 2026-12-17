@@ -367,7 +367,7 @@ the full-screen one) from round three (`landing/research/hero-round3-oct17.html`
   directions.
 - **`/download`** is in `components/book/get/`. It holds:
   - the download, as a real link to `DMG_URL`, with the install steps appearing under it, and under the link
-    "macOS 14 or later · Apple silicon · Free trial"
+    "macOS 15 or later · Apple silicon · Free trial"
   - a frame of four photographs in turn, with a slow dissolve and drift (`Rotation.tsx`)
 
   **No pricing** (Nov 8, Yulun: "remove pricing, we will go with free trial"): the plans, the checkout sheet and
@@ -580,7 +580,7 @@ and the foot.
 - **The accessory is clear but unnamed:** "something small enough to sit on whatever you already
   wear". It is never named and never pictured.
 - **Download for Mac.** The link lives in `lib/download.ts`. It is the beta DMG until 1.0 is hosted.
-- **Requirements:** "macOS 14 or later · Apple silicon".
+- **Requirements:** "macOS 15 or later · Apple silicon".
 - **Sending to agents is "in preview"; eyes are "soon".** Sending is simulated in 1.0, and eye
   tracking is in beta.
 - **Not on the page:** pricing, the history and the founder story.
