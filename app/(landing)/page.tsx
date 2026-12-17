@@ -11,7 +11,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: "Fovea",
-  operatingSystem: "macOS 14 or later",
+  operatingSystem: "macOS 15 or later",
   applicationCategory: "DeveloperApplication",
   description:
     "Fovea is the way in for every agent: your voice and, soon, your eyes. It starts in your workspace, from the Mac's notch.",

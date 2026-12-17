@@ -3,7 +3,7 @@
 // the app itself asks for the invited email.
 
 const Apps = [
-  { name: "Fovea Beta", role: "Main app", description: "The main Fovea app for voice input, screen capture, Quick Q&A, and Memory.", requirement: "macOS 14+ · Apple Silicon", button: "Download Fovea Beta", href: "https://updates.hellofovea.com/beta/fovea-mac/releases/latest.dmg", track: "beta-mac" },
+  { name: "Fovea Beta", role: "Main app", description: "The main Fovea app for voice input, screen capture, Quick Q&A, and Memory.", requirement: "macOS 15+ · Apple Silicon", button: "Download Fovea Beta", href: "https://updates.hellofovea.com/beta/fovea-mac/releases/latest.dmg", track: "beta-mac" },
   { name: "FoveaGaze", role: "Eye-tracking companion", description: "Adds gaze input and calibration to Fovea. Install it with Fovea Beta for Eye Tracking.", requirement: "Apple Silicon", button: "Download FoveaGaze", href: "https://updates.hellofovea.com/beta/fovea-gaze/releases/latest.dmg", track: "beta-gaze" },
   { name: "FoveaGazeCollect", role: "Data collection", description: "A separate app for invited participants to record and upload gaze data for model improvement.", requirement: "Apple Silicon", button: "Download GazeCollect", href: "https://updates.hellofovea.com/beta/fovea-gaze-collect/releases/latest.dmg", track: "beta-gaze-collect" },
 ] as const;

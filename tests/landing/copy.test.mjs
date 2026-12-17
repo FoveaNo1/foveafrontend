@@ -51,7 +51,7 @@ test("the why is context alone, not access", () => {
 
 test("the download points at an https DMG and names what it needs", () => {
   assert.match(DMG_URL, /^https:\/\/updates\.hellofovea\.com\/.+\.dmg$/);
-  assert.equal(REQUIREMENTS, "macOS 14 or later · Apple silicon");
+  assert.equal(REQUIREMENTS, "macOS 15 or later · Apple silicon");
 });
 
 test("the nav names the pages, one short word each", () => {

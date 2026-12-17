@@ -10,7 +10,7 @@ export const BookCopy = {
   title: "Talk to your agents from the notch.",
   titleSoft: "Just for now.",
   download: "Download for Mac",
-  requirements: "macOS 14 or later · Apple silicon",
+  requirements: "macOS 15 or later · Apple silicon",
   dancerAlt: "A dancer on yellow, a red scarf swirling round her.",
   /** The film, first: its label, and one plain sentence under it. */
   film: "A film",
